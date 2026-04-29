@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Background color check karne ke liye */
+body {
+  background-color: #f8fafc;
+}
